@@ -2051,7 +2051,7 @@ dependencies = [
  "ip_network",
  "l3-tcp",
  "logging",
- "rand 0.8.5",
+ "rand 0.9.1",
  "tokio",
  "tracing",
  "tun",
@@ -2465,7 +2465,7 @@ dependencies = [
  "parking_lot",
  "phoenix-channel",
  "png",
- "rand 0.8.5",
+ "rand 0.9.1",
  "reqwest",
  "rustls",
  "sadness-generator",
@@ -2553,7 +2553,7 @@ dependencies = [
  "clap",
  "futures",
  "logging",
- "rand 0.8.5",
+ "rand 0.9.1",
  "reqwest",
  "serde",
  "serde_json",
@@ -2596,7 +2596,7 @@ dependencies = [
  "opentelemetry_sdk",
  "phoenix-channel",
  "proptest",
- "rand 0.8.5",
+ "rand 0.9.1",
  "rustls",
  "secrecy",
  "serde",
@@ -4057,7 +4057,7 @@ dependencies = [
  "anyhow-ext",
  "dns-types",
  "ip-packet",
- "rand 0.8.5",
+ "rand 0.9.1",
  "tracing",
 ]
 
@@ -5796,9 +5796,9 @@ dependencies = [
 
 [[package]]
 name = "quinn-proto"
-version = "0.11.12"
+version = "0.11.14"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "49df843a9161c85bb8aae55f101bc0bac8bcafd637a620d9122fd7e0b2f7422e"
+checksum = "434b42fec591c96ef50e21e886936e66d3cc3f737104fdb9b737c40ffb94c098"
 dependencies = [
  "bytes",
  "getrandom 0.3.3",
@@ -6285,9 +6285,9 @@ dependencies = [
 
 [[package]]
 name = "rustls-webpki"
-version = "0.103.8"
+version = "0.103.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2ffdfa2f5286e2247234e03f680868ac2815974dc39e00ea15adc445d0aafe52"
+checksum = "20a6af516fea4b20eccceaf166e8aa666ac996208e8a644ce3ef5aa783bc7cd4"
 dependencies = [
  "ring",
  "rustls-pki-types",
@@ -6973,7 +6973,7 @@ dependencies = [
  "itertools",
  "logging",
  "once_cell",
- "rand 0.8.5",
+ "rand 0.9.1",
  "ringbuffer",
  "sha1",
  "sha2",
@@ -8513,7 +8513,7 @@ dependencies = [
  "opentelemetry",
  "proptest",
  "proptest-state-machine",
- "rand 0.8.5",
+ "rand 0.9.1",
  "rangemap",
  "ringbuffer",
  "secrecy",
